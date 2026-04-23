@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --yes --typescript=false --eslint=false --tailwind=false --src-dir=false --app=true --import-alias=\"@/*\")",
+      "Read(//private/tmp/**)",
+      "Bash(npx create-next-app@latest pathao-deploy --yes --typescript=false --eslint=false --tailwind=false --src-dir=false --app=true --import-alias=\"@/*\")",
+      "Bash(cp -r /tmp/pathao-deploy/* /Users/alviahmed/Downloads/pathao_demo_marchent/)",
+      "Bash(cp -r /tmp/pathao-deploy/.gitignore /Users/alviahmed/Downloads/pathao_demo_marchent/)",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
